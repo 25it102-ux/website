@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agri Shop - Farmers Online Selling</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f3ffe6;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #2ecc71, #27ae60);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #145a32;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1524593119773-7f75a889b8cd?auto=format&fit=crop&w=1350&q=60') no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #1f7a1f;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #27ae60;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Agri Shop</h1>
+    <p>Farmers Online Selling Platform</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero" id="home">
+    Fresh Farm Products Delivered
+  </div>
+
+  <div class="section" id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443" />
+        <h3>Fresh Tomatoes</h3>
+        <p>Price: ₹30/kg</p>
+        <a class="btn" href="#">Buy Now</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2" />
+        <h3>Organic Carrots</h3>
+        <p>Price: ₹40/kg</p>
+        <a class="btn" href="#">Buy Now</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" />
+        <h3>Fresh Potatoes</h3>
+        <p>Price: ₹25/kg</p>
+        <a class="btn" href="#">Buy Now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="about">
+    <h2>About Us</h2>
+    <p>Agri Shop is a platform that allows farmers to sell their products directly to customers. We ensure fresh, organic, and chemical-free produce.</p>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@agrishop.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </div>
+
+  <footer>
+    <p>© 2025 Agri Shop | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
